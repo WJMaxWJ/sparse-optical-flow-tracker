@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+.idea/
+.vscode/
+
+output/
+
+*.csv
+*.avi
+*.mp4
+
+.DS_Store
